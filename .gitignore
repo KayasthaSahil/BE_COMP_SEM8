@@ -1,0 +1,10 @@
+*.exe
+*.o
+*.obj
+*.out
+.DS_Store
+node_modules/
+__pycache__/
+.venv/
+.env
+parallel_bfs_dfs

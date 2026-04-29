@@ -1,0 +1,13 @@
+array_size,processes,time_sec,type
+10000,1,0.02007,sequential
+100000,1,0.355081,sequential
+500000,1,2.061244,sequential
+1000000,1,4.498516,sequential
+10000,2,0.013387,parallel
+10000,4,0.007642,parallel
+100000,2,0.154063,parallel
+100000,4,0.101596,parallel
+500000,2,1.197062,parallel
+500000,4,0.750596,parallel
+1000000,2,3.804802,parallel
+1000000,4,2.70637,parallel

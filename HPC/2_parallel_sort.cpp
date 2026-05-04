@@ -1,6 +1,6 @@
 /*
  * Parallel Bubble & Merge Sort using OpenMP
- * Compile: g++ -fopenmp -o parallel_sort 2_parallel_sort.cpp
+ * Compile: g++ -fopenmp -o parallel_sort 2_parallel_sort.cpp 
  * Run    : ./parallel_sort
  */
 #include <iostream>
